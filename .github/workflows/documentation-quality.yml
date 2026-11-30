@@ -1,0 +1,49 @@
+name: Documentation quality
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  documentation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check Markdown headings and local links
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import re
+          import subprocess
+          import sys
+          from urllib.parse import unquote, urlsplit
+
+          files = subprocess.check_output(["git", "ls-files", "*.md"], text=True).splitlines()
+          errors = []
+          for name in files:
+              path = pathlib.Path(name)
+              text = path.read_text(encoding="utf-8")
+              if not re.search(r"^# .+", text, re.MULTILINE):
+                  errors.append(f"{name}: missing top-level heading")
+              # Ignore fenced examples; only ordinary inline links are checked.
+              text = re.sub(r"(?ms)^(`{3,}|~{3,}).*?^\1\s*$", "", text)
+              for match in re.finditer(r"(?<!!)\[[^\]]+\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)", text):
+                  target = match.group(1).strip("<>")
+                  parts = urlsplit(target)
+                  if parts.scheme or parts.netloc or not parts.path:
+                      continue
+                  destination = path.parent / unquote(parts.path)
+                  if not destination.exists():
+                      errors.append(f"{name}: missing local link {target}")
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print(f"Checked headings and local links in {len(files)} Markdown files.")
+          PY
