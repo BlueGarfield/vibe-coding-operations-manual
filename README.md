@@ -65,11 +65,13 @@ An agent may propose or prepare work, but cannot substitute for a human decision
 13. [Cost management](manual/13-cost-management.md)
 14. [Agent orchestration](manual/14-agent-orchestration.md)
 15. [CoStint case study](manual/15-costint-case-study.md) — founder-reported; unverified details are not invented.
+16. [Production SaaS Readiness: From AI-Generated Prototype to Commercial Software](manual/16-production-saas-readiness.md)
 
 ## Toolkits and examples
 
 - [Prompts](prompts/): reusable instructions for reviews, audits, testing, and incidents. Adapt them to your context and independently verify results.
 - [Templates](templates/): operational starting points for decisions, risks, evidence, testing, and releases.
+- SaaS readiness toolkit: [checklist](templates/saas-readiness-checklist.md), [control register (CSV)](templates/saas-control-register.csv), [audit prompt](prompts/saas-production-audit.md), and [release gate playbook](playbooks/saas-release-gate.md).
 - [Security](security/) and [compliance](compliance/): practical controls, mappings, and evidence tracking.
 - [Playbooks](playbooks/): repeatable workflows from onboarding through incident response.
 - Illustrative, **untested operational examples**, not deployable reference implementations: [Next.js and Supabase](examples/nextjs-supabase/), [React Native and Expo](examples/react-native-expo/), and [Python and FastAPI](examples/python-fastapi/).
