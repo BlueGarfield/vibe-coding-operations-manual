@@ -6,7 +6,7 @@ Community Edition v1.0 · Author: Adam Berba · Clickless Lab, a BlueGarfield Ve
 
 An open-source project in development to help founders, independent developers, and nontechnical entrepreneurs build secure, maintainable, production-ready applications with AI coding agents. This is a practical operating manual, not a promise that an application is secure or compliant.
 
-The proposed software and documentation licenses are **pending maintainer approval**; see [Licensing](#licensing) before reuse.
+See [Licensing](#licensing) for the MIT software and CC BY 4.0 documentation license scopes. The formal v1.0.0 publication gate is documented in [release readiness](release/v1.0.0-publication-gate.md).
 
 ## Table of contents
 
@@ -88,11 +88,11 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.m
 
 ## Roadmap
 
-- Review and approve licensing, governance, and ownership.
+- Complete the rights review, independent technical review, and v1.0.0 publication gate.
 - Improve chapters with community feedback and verified primary sources.
 - Develop and test reference implementations separately from the operational examples.
 - Expand accessibility, translations, and reproducible validation.
 
 ## Licensing
 
-The proposed model is the [MIT License](https://opensource.org/license/mit) for software and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for documentation. These licenses have **not yet been adopted**; maintainers must approve the terms, clarify file scope and third-party rights, and add appropriate license notices before the project can be treated as licensed under them. Until then, do not assume permission to reuse or redistribute.
+Original software is licensed under MIT and original educational content under CC BY 4.0, subject to the scope, attribution requirements and third-party exclusions in [LICENSE.md](LICENSE.md). Only material for which the maintainer has licensing authority is covered.
