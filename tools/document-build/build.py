@@ -92,6 +92,8 @@ def style_docx(path, revision, manifest_hash, timestamp):
     doc.styles['Heading 1'].paragraph_format.page_break_before=True
     if 'Source Code' in doc.styles:
         doc.styles['Source Code'].font.name='DejaVu Sans Mono';doc.styles['Source Code'].font.size=Pt(7.5)
+    if 'Verbatim Char' in doc.styles:
+        doc.styles['Verbatim Char'].font.name='DejaVu Sans Mono';doc.styles['Verbatim Char'].font.size=Pt(8.1)
     for table in doc.tables:
         table.autofit=False
         # Proportional widths based on longest content, bounded to avoid extreme columns.
@@ -106,16 +108,22 @@ def style_docx(path, revision, manifest_hash, timestamp):
                 for p in cell.paragraphs:
                     p.paragraph_format.space_after=Pt(4)
                     for r in p.runs:r.font.size=Pt(8)
+                if len(table.rows)<=6 and sum(len(c.text) for row in table.rows for c in row.cells)<900 and rownum<len(table.rows)-1:
+                    for p in cell.paragraphs:p.paragraph_format.keep_with_next=True
                 if rownum==0:
                     shade=OxmlElement('w:shd');shade.set(qn('w:fill'),'E7F1F6');cell._tc.get_or_add_tcPr().append(shade)
             if rownum==0:
                 repeat=OxmlElement('w:tblHeader');row._tr.get_or_add_trPr().append(repeat)
     # Fit every rendered diagram inside printable width AND height.
-    for shape in doc.inline_shapes:
+    for figure_index,shape in enumerate(doc.inline_shapes):
+        description=shape._inline.docPr.get("descr", "Workflow diagram")
+        for element in shape._inline.iter():
+            if "descr" in element.attrib:element.set("descr",description)
         width,height=shape.width/914400,shape.height/914400
-        scale=min(6.5/width,7.7/height)
+        height_limit=7.7 if figure_index==6 else 6.9
+        scale=min(6.5/width,height_limit/height)
         shape.width=int(shape.width*scale);shape.height=int(shape.height*scale)
-        paragraph=shape._inline.getparent().getparent()
+        paragraph=shape._inline.getparent().getparent().getparent()
         prop=paragraph.find(qn('w:pPr'))
         if prop is None:prop=OxmlElement('w:pPr');paragraph.insert(0,prop)
         justify=OxmlElement('w:jc');justify.set(qn('w:val'),'center');prop.append(justify)
@@ -167,7 +175,7 @@ def style_docx(path, revision, manifest_hash, timestamp):
     for index,heading in enumerate(headings):
         start=OxmlElement('w:bookmarkStart');start.set(qn('w:id'),str(5000+index));start.set(qn('w:name'),f'manual_toc_{index}')
         end=OxmlElement('w:bookmarkEnd');end.set(qn('w:id'),str(5000+index))
-        heading._p.insert(0,start);heading._p.append(end)
+        heading._p.insert(1 if len(heading._p) and heading._p[0].tag==qn('w:pPr') else 0,start);heading._p.append(end)
         p=doc.add_paragraph(style='Manual TOC Entry')
         cover_anchor.addprevious(p._p)
         link=OxmlElement('w:hyperlink');link.set(qn('w:anchor'),f'manual_toc_{index}')
@@ -279,6 +287,11 @@ def main():
     metadata=document.metadata;dt=datetime.fromtimestamp(timestamp,timezone.utc).strftime('D:%Y%m%d%H%M%SZ')
     metadata.update({'creationDate':dt,'modDate':dt,'author':'Adam Berba','title':'The Vibe Coding Operations Manual — Community Edition v1.0.0'})
     document.set_metadata(metadata)
+    xml_metadata=document.get_xml_metadata()
+    if xml_metadata:
+        iso=datetime.fromtimestamp(timestamp,timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+        xml_metadata=re.sub(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z',iso,xml_metadata)
+        document.set_xml_metadata(xml_metadata)
     document.xref_set_key(-1,'ID',f'[<{manifest_hash[:32]}><{manifest_hash[:32]}>]')
     temp_pdf=pdf.with_suffix('.normalized.pdf');document.save(temp_pdf,garbage=4,deflate=True,no_new_id=True);document.close();temp_pdf.replace(pdf)
     manifest['tools']={'pandoc':run('pandoc','--version').splitlines()[0],'libreoffice':run(office,'--version').strip(),'chromium':run(os.environ.get('CHROMIUM',shutil.which('chromium')),'--version').strip(),'python':run('python3','--version').strip(),**{p:importlib.metadata.version(p) for p in ['python-docx','PyMuPDF','Pillow','playwright']},'mermaid':json.loads((ROOT/'tools/document-build/node_modules/mermaid/package.json').read_text())['version']}
