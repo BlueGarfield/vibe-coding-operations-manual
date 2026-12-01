@@ -1,0 +1,24 @@
+{
+  "candidate_commit": "2517cc15df628d5b3fdcfbd9ef042497bd3c97e8",
+  "scope": "Unauthenticated candidate raw-file downloads, not published release assets",
+  "results": [
+    {
+      "url": "https://raw.githubusercontent.com/BlueGarfield/vibe-coding-operations-manual/2517cc15df628d5b3fdcfbd9ef042497bd3c97e8/release/assets/The_Vibe_Coding_Operations_Manual_v1.0.0.docx",
+      "status": 200,
+      "bytes": 761025,
+      "content_type": "application/octet-stream",
+      "signature_valid": true,
+      "sha256": "006421cac1e568326a84a2ae5bd0e321cb970fe75c8a875e6526200ed7f3b233",
+      "hash_matches": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BlueGarfield/vibe-coding-operations-manual/2517cc15df628d5b3fdcfbd9ef042497bd3c97e8/release/assets/The_Vibe_Coding_Operations_Manual_v1.0.0.pdf",
+      "status": 200,
+      "bytes": 1486296,
+      "content_type": "application/octet-stream",
+      "signature_valid": true,
+      "sha256": "d30c2b974a63b9a0ae47afa0b5453a7dda06ff697e90e21e4452aac3510226d9",
+      "hash_matches": true
+    }
+  ]
+}
