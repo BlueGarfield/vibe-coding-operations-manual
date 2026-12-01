@@ -2,7 +2,7 @@
 
 **Don't just vibe code. Vibe engineer.**
 
-Community Edition v1.0 · Author: Adam Berba · Clickless Lab, a BlueGarfield Venture Studios initiative
+Community Edition v1.0.0 · Author: Adam Berba · Clickless Lab, a BlueGarfield Venture Studios initiative
 
 An open-source project in development to help founders, independent developers, and nontechnical entrepreneurs build secure, maintainable, production-ready applications with AI coding agents. This is a practical operating manual, not a promise that an application is secure or compliant.
 

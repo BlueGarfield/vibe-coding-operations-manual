@@ -31,3 +31,5 @@ Review the proposed matrix before execution. Inspect test setup and assertions f
 - Critical journeys and failure cases have named owners and recorded results on the release candidate.
 - Relevant automated checks pass, and representative manual and accessibility checks are recorded.
 - Failures and untested areas are fixed or explicitly accepted by the responsible human, with a follow-up owner and date. A human approves release; an agent does not waive a failed gate.
+
+For a SaaS release, acceptance of nonblocking residual risks follows the [Chapter 16 release gates](16-production-saas-readiness.md#four-release-decision-gates). A critical failed or unverified release-blocking control remains NO-GO; human risk acceptance does not waive it.

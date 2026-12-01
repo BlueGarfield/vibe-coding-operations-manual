@@ -21,6 +21,8 @@ Record product, markets, platforms, architecture, data classes, candidate revisi
 | UNKNOWN | Insufficient verification, including missing, stale, incomplete, or inaccessible evidence. |
 | N/A | Documented non-applicability reviewed by the accountable owner. |
 
+Implementation maturity in the existing security control matrix (implemented, partial, or missing) is separate from the evidence result here. Implemented never automatically means PASS; a not-applicable entry still requires reviewed scope and rationale before N/A.
+
 Start every register row as UNKNOWN. An implementation, test file, agent assertion, or checklist tick alone is not PASS. Evidence records include source, collector, collection date, coverage period, environment, revision, method/command, expected and actual results, limitations, and reviewer. Link remediation and retest results without overwriting history. Reassess evidence affected by changes; N/A requires a scope-specific rationale and human review, not an empty field.
 
 Risk classifications below are recommended starting points: **Critical** concerns unauthorized access, serious loss, financial integrity, or release authority; **High** concerns material customer, security, legal, or reliability harm; **Moderate** concerns bounded operational or cost exposure. Owners confirm impact and may increase severity for their context. Severity and status are separate from the release-blocker decision; Moderate does not imply optional.

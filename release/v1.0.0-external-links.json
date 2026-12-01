@@ -1,0 +1,775 @@
+{
+  "checked_at_utc": "2026-12-01T16:44:22.542444+00:00",
+  "source_revision": "1c001d6acbc86a98f30a687c39b997347b4ccedd",
+  "source_scope": "Tracked Markdown plus untracked release Markdown notices; current working-tree content",
+  "markdown_files": 68,
+  "distinct_urls": 46,
+  "max_concurrency": 6,
+  "timeout_seconds": 25,
+  "results": [
+    {
+      "url": "https://asvs.owasp.org/",
+      "source_files": [
+        "manual/16-production-saas-readiness.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://asvs.owasp.org/",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.17
+    },
+    {
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "source_files": [
+        "manual/07-database-and-api.md",
+        "security/access-control.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.15
+    },
+    {
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+      "source_files": [
+        "manual/04-agent-configuration.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.17
+    },
+    {
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+      "source_files": [
+        "manual/07-database-and-api.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.21
+    },
+    {
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+      "source_files": [
+        "manual/02-technology-stack.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.19
+    },
+    {
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+      "source_files": [
+        "security/threat-model.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.22
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_files": [
+        "LICENSE.md",
+        "release/THIRD_PARTY_NOTICES.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://creativecommons.org/licenses/by/4.0/",
+      "content_type": "text/html",
+      "classification": "reachable",
+      "elapsed_seconds": 0.17
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "source_files": [
+        "LICENSE.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "content_type": "text/html",
+      "classification": "reachable",
+      "elapsed_seconds": 0.21
+    },
+    {
+      "url": "https://csrc.nist.gov/projects/ssdf",
+      "source_files": [
+        "manual/16-production-saas-readiness.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/projects/ssdf",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.27
+    },
+    {
+      "url": "https://developer.apple.com/app-store/app-privacy-details/",
+      "source_files": [
+        "compliance/apple-app-store-checklist.md",
+        "manual/10-apple-app-store.md",
+        "security/data-privacy.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://developer.apple.com/app-store/app-privacy-details/",
+      "content_type": "text/html",
+      "classification": "reachable",
+      "elapsed_seconds": 0.18
+    },
+    {
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "source_files": [
+        "compliance/apple-app-store-checklist.md",
+        "manual/10-apple-app-store.md",
+        "manual/16-production-saas-readiness.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://developer.apple.com/app-store/review/guidelines/",
+      "content_type": "text/html",
+      "classification": "reachable",
+      "elapsed_seconds": 0.2
+    },
+    {
+      "url": "https://developer.apple.com/help/app-store-connect/",
+      "source_files": [
+        "compliance/apple-app-store-checklist.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://developer.apple.com/help/app-store-connect/",
+      "content_type": "text/html; charset=UTF-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.2
+    },
+    {
+      "url": "https://developer.apple.com/testflight/",
+      "source_files": [
+        "manual/10-apple-app-store.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://developer.apple.com/testflight/",
+      "content_type": "text/html",
+      "classification": "reachable",
+      "elapsed_seconds": 0.33
+    },
+    {
+      "url": "https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments",
+      "source_files": [
+        "playbooks/production-deployment.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.47
+    },
+    {
+      "url": "https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions",
+      "source_files": [
+        "manual/06-devsecops.md",
+        "security/dependency-security.md"
+      ],
+      "redirects": [
+        {
+          "status": 301,
+          "from": "https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions",
+          "to": "https://docs.github.com/en/actions/reference/security/secure-use"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/actions/reference/security/secure-use",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.24
+    },
+    {
+      "url": "https://docs.github.com/en/actions/use-cases-and-examples/building-and-testing",
+      "source_files": [
+        "manual/06-devsecops.md"
+      ],
+      "redirects": [
+        {
+          "status": 301,
+          "from": "https://docs.github.com/en/actions/use-cases-and-examples/building-and-testing",
+          "to": "https://docs.github.com/en/actions/tutorials/build-and-test-code"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/actions/tutorials/build-and-test-code",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.38
+    },
+    {
+      "url": "https://docs.github.com/en/code-security",
+      "source_files": [
+        "manual/16-production-saas-readiness.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/code-security",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 3.66
+    },
+    {
+      "url": "https://docs.github.com/en/code-security/concepts/secret-security/push-protection",
+      "source_files": [
+        "security/secrets-management.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/code-security/concepts/secret-security/push-protection",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.29
+    },
+    {
+      "url": "https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning",
+      "source_files": [
+        "security/secrets-management.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.1
+    },
+    {
+      "url": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-alerts",
+      "source_files": [
+        "security/dependency-security.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-alerts",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.38
+    },
+    {
+      "url": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning",
+      "source_files": [
+        "manual/05-github-governance.md"
+      ],
+      "redirects": [
+        {
+          "status": 301,
+          "from": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning",
+          "to": "https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.19
+    },
+    {
+      "url": "https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph",
+      "source_files": [
+        "manual/02-technology-stack.md"
+      ],
+      "redirects": [
+        {
+          "status": 301,
+          "from": "https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-the-dependency-graph",
+          "to": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-graph"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-graph",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 5.99
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions",
+      "source_files": [
+        "manual/04-agent-configuration.md"
+      ],
+      "redirects": [
+        {
+          "status": 301,
+          "from": "https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions",
+          "to": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.81
+    },
+    {
+      "url": "https://docs.github.com/en/copilot/responsible-use",
+      "source_files": [
+        "manual/01-ai-native-development.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/copilot/responsible-use",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.36
+    },
+    {
+      "url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects",
+      "source_files": [
+        "manual/03-product-requirements.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.23
+    },
+    {
+      "url": "https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/reviewing-the-audit-log-for-your-organization",
+      "source_files": [
+        "security/continuous-compliance.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/reviewing-the-audit-log-for-your-organization",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.96
+    },
+    {
+      "url": "https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization",
+      "source_files": [
+        "security/access-control.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.85
+    },
+    {
+      "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews",
+      "source_files": [
+        "manual/05-github-governance.md"
+      ],
+      "redirects": [
+        {
+          "status": 301,
+          "from": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews",
+          "to": "https://docs.github.com/en/pull-requests/reference/pull-request-reviews"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/pull-requests/reference/pull-request-reviews",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.29
+    },
+    {
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+      "source_files": [
+        "manual/05-github-governance.md",
+        "manual/16-production-saas-readiness.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.08
+    },
+    {
+      "url": "https://docs.stripe.com/webhooks",
+      "source_files": [
+        "manual/16-production-saas-readiness.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://docs.stripe.com/webhooks",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.63
+    },
+    {
+      "url": "https://github.com/BlueGarfield/vibe-coding-operations-manual",
+      "source_files": [
+        "LICENSE.md",
+        "release/THIRD_PARTY_NOTICES.md",
+        "release/v1.0.0-publication-gate.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://github.com/BlueGarfield/vibe-coding-operations-manual",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.8
+    },
+    {
+      "url": "https://github.com/advisories",
+      "source_files": [
+        "security/dependency-security.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://github.com/advisories",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.53
+    },
+    {
+      "url": "https://mas.owasp.org/MASVS/",
+      "source_files": [
+        "manual/16-production-saas-readiness.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://mas.owasp.org/MASVS/",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.19
+    },
+    {
+      "url": "https://owasp.org/projects/api-security-project",
+      "source_files": [
+        "manual/16-production-saas-readiness.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://owasp.org/projects/api-security-project",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.4
+    },
+    {
+      "url": "https://owasp.org/www-community/Threat_Modeling",
+      "source_files": [
+        "manual/03-product-requirements.md"
+      ],
+      "redirects": [
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-community/Threat_Modeling",
+          "to": "https://community.owasp.org/Threat_Modeling"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://community.owasp.org/Threat_Modeling",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.31
+    },
+    {
+      "url": "https://owasp.org/www-project-api-security/",
+      "source_files": [
+        "manual/07-database-and-api.md"
+      ],
+      "redirects": [
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-project-api-security/",
+          "to": "https://owasp.org/www-project-api-security"
+        },
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-project-api-security",
+          "to": "https://owasp.org/projects/api-security-project"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://owasp.org/projects/api-security-project",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.61
+    },
+    {
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "source_files": [
+        "compliance/owasp-control-mapping.md"
+      ],
+      "redirects": [
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-project-application-security-verification-standard/",
+          "to": "https://owasp.org/www-project-application-security-verification-standard"
+        },
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-project-application-security-verification-standard",
+          "to": "https://owasp.org/asvs"
+        },
+        {
+          "status": 308,
+          "from": "https://owasp.org/asvs",
+          "to": "https://asvs.owasp.org/"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://asvs.owasp.org/",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.55
+    },
+    {
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+      "source_files": [
+        "manual/01-ai-native-development.md"
+      ],
+      "redirects": [
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+          "to": "https://owasp.org/www-project-top-10-for-large-language-model-applications"
+        },
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-project-top-10-for-large-language-model-applications",
+          "to": "https://owasp.org/projects/top-10-for-large-language-model-applications"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://owasp.org/projects/top-10-for-large-language-model-applications",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.9
+    },
+    {
+      "url": "https://owasp.org/www-project-top-ten/",
+      "source_files": [
+        "compliance/owasp-control-mapping.md"
+      ],
+      "redirects": [
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-project-top-ten/",
+          "to": "https://owasp.org/www-project-top-ten"
+        },
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-project-top-ten",
+          "to": "https://owasp.org/projects/top-ten"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://owasp.org/projects/top-ten",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.46
+    },
+    {
+      "url": "https://owasp.org/www-project-web-security-testing-guide/",
+      "source_files": [
+        "manual/06-devsecops.md"
+      ],
+      "redirects": [
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-project-web-security-testing-guide/",
+          "to": "https://owasp.org/www-project-web-security-testing-guide"
+        },
+        {
+          "status": 308,
+          "from": "https://owasp.org/www-project-web-security-testing-guide",
+          "to": "https://owasp.org/projects/web-security-testing-guide"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://owasp.org/projects/web-security-testing-guide",
+      "content_type": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.42
+    },
+    {
+      "url": "https://play.google.com/about/developer-content-policy/",
+      "source_files": [
+        "compliance/google-play-checklist.md",
+        "manual/11-google-play.md"
+      ],
+      "redirects": [
+        {
+          "status": 301,
+          "from": "https://play.google.com/about/developer-content-policy/",
+          "to": "https://play.google/developer-content-policy/"
+        }
+      ],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://play.google/developer-content-policy/",
+      "content_type": "text/html",
+      "classification": "reachable",
+      "elapsed_seconds": 0.64
+    },
+    {
+      "url": "https://play.google/developer-content-policy/",
+      "source_files": [
+        "manual/16-production-saas-readiness.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://play.google/developer-content-policy/",
+      "content_type": "text/html",
+      "classification": "reachable",
+      "elapsed_seconds": 0.53
+    },
+    {
+      "url": "https://support.google.com/googleplay/android-developer/",
+      "source_files": [
+        "compliance/google-play-checklist.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://support.google.com/googleplay/android-developer/",
+      "content_type": "text/html; charset=UTF-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.98
+    },
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/10787469",
+      "source_files": [
+        "manual/11-google-play.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://support.google.com/googleplay/android-developer/answer/10787469",
+      "content_type": "text/html; charset=UTF-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.55
+    },
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en",
+      "source_files": [
+        "compliance/google-play-checklist.md",
+        "security/data-privacy.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en",
+      "content_type": "text/html; charset=UTF-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.53
+    },
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/9845334",
+      "source_files": [
+        "manual/11-google-play.md"
+      ],
+      "redirects": [],
+      "method": "GET",
+      "tls_verification": true,
+      "status": 200,
+      "final_url": "https://support.google.com/googleplay/android-developer/answer/9845334",
+      "content_type": "text/html; charset=UTF-8",
+      "classification": "reachable",
+      "elapsed_seconds": 0.44
+    }
+  ]
+}

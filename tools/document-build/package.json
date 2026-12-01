@@ -1,0 +1,1 @@
+{"name":"vibe-manual-document-build","private":true,"version":"1.0.0","description":"Mermaid renderer for manual exports","license":"MIT","dependencies":{"mermaid":"12.4.1"}}

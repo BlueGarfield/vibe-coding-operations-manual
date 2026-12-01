@@ -20,3 +20,5 @@ Provide a readiness checklist with pass/fail/unknown, severity, owner, evidence 
 
 ## Uncertainty and approvals
 Record missing tests, unverified operational assumptions, and checks not performed. The recommendation is not approval: release owner, operations/on-call, security, and other required stakeholders must approve deployment and exceptions under local policy. Obtain authorization before production or disruptive checks.
+
+For SaaS assessments, apply the [Chapter 16 release gates](../manual/16-production-saas-readiness.md#four-release-decision-gates): only nonblocking residual risks may be accepted; unresolved release blockers remain NO-GO and cannot be overridden by a score or recommendation.

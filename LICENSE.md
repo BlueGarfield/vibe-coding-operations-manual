@@ -2,7 +2,7 @@
 
 Copyright 2026 Adam Berba. Published by Clickless Lab, a BlueGarfield Venture Studios initiative.
 
-Maintainer approval to adopt the following licensing model was provided on December 1, 2026. This branch proposes the implementation for review before merging.
+Maintainer approval to adopt the following licensing model was provided on December 1, 2026. Release publication remains subject to the final candidate review and approval gate.
 
 - Original educational text, manuals, prompts, prose templates, checklists, diagrams and CSV control registers are offered under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The [legal code](https://creativecommons.org/licenses/by/4.0/legalcode) governs the grant. Generated PDF and Word editions of this material carry the same license.
 - Original software, executable scripts, workflow configuration and runnable example code are offered under the [MIT License](LICENSES/MIT.txt).

@@ -57,3 +57,5 @@ report exact results and checks not run. Do not deploy or change credentials.
 - [GitHub: Building and testing with GitHub Actions](https://docs.github.com/en/actions/use-cases-and-examples/building-and-testing)
 - [GitHub: Security hardening for GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions)
 - [OWASP: Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
+
+For a SaaS release, accept only nonblocking residual risks under the [Chapter 16 release gates](16-production-saas-readiness.md#four-release-decision-gates); unresolved release-blocking controls remain NO-GO regardless of risk acceptance.

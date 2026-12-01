@@ -16,3 +16,5 @@ Dependencies include direct and transitive packages, build tools, container imag
 
 - Inventory and lockfile reflect the deployed artifacts; alerts are resolved or have documented time-bound exceptions, with validation results recorded.
 - A human maintainer approves adoption and upgrades; the security/risk owner approves exceptions, and the release owner approves production deployment.
+
+For a SaaS release, apply the [Chapter 16 release gates](../manual/16-production-saas-readiness.md#four-release-decision-gates). Risk acceptance covers only nonblocking residual findings; an unresolved release-blocking dependency finding or unknown critical coverage remains NO-GO.
