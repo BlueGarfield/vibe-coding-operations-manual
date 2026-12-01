@@ -1,0 +1,84 @@
+{
+  "assets": {
+    "The_Vibe_Coding_Operations_Manual_v1.0.0.docx": "006421cac1e568326a84a2ae5bd0e321cb970fe75c8a875e6526200ed7f3b233",
+    "The_Vibe_Coding_Operations_Manual_v1.0.0.pdf": "d30c2b974a63b9a0ae47afa0b5453a7dda06ff697e90e21e4452aac3510226d9"
+  },
+  "chapters": 16,
+  "controls": 38,
+  "csv_columns": 30,
+  "diagrams": [
+    {
+      "bbox": [
+        231.10000610351562,
+        243.05078125,
+        364.20001220703125,
+        739.8507690429688
+      ],
+      "page": 3
+    },
+    {
+      "bbox": [
+        165.0,
+        51.80078125,
+        430.3500061035156,
+        548.6007690429688
+      ],
+      "page": 11
+    },
+    {
+      "bbox": [
+        238.0,
+        80.55078125,
+        357.3500061035156,
+        577.3507690429688
+      ],
+      "page": 14
+    },
+    {
+      "bbox": [
+        247.39999389648438,
+        51.80078125,
+        347.95001220703125,
+        548.6007690429688
+      ],
+      "page": 17
+    },
+    {
+      "bbox": [
+        260.04998779296875,
+        80.55078125,
+        335.29998779296875,
+        577.3507690429688
+      ],
+      "page": 20
+    },
+    {
+      "bbox": [
+        212.89999389648438,
+        80.55078125,
+        382.3999938964844,
+        577.3507690429688
+      ],
+      "page": 28
+    },
+    {
+      "bbox": [
+        110.55000305175781,
+        164.95074462890625,
+        484.75,
+        719.3507690429688
+      ],
+      "page": 36
+    }
+  ],
+  "documentation-quality.yml": "Checked headings and local links in 74 Markdown files.",
+  "docx_external_links": 58,
+  "docx_internal_links": 45,
+  "local_links_and_anchors": 280,
+  "markdown_files": 74,
+  "pdf_links": 118,
+  "pdf_pages": 53,
+  "security-checks.yml": "No common credential patterns found in tracked text files.",
+  "source_manifest_sha256": "f7981ddacb0e63d0322da9c7dcefa2a49468adbbc1e9de6358c383ba1bb44c21",
+  "source_revision": "3d1f886886d150130c794b7e19fcddd686c10012"
+}

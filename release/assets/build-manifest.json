@@ -1,0 +1,49 @@
+{
+  "assets": {
+    "The_Vibe_Coding_Operations_Manual_v1.0.0.docx": "006421cac1e568326a84a2ae5bd0e321cb970fe75c8a875e6526200ed7f3b233",
+    "The_Vibe_Coding_Operations_Manual_v1.0.0.pdf": "d30c2b974a63b9a0ae47afa0b5453a7dda06ff697e90e21e4452aac3510226d9"
+  },
+  "diagrams": 7,
+  "dirty_layout_preview": false,
+  "inputs": {
+    "LICENSE.md": "0378b6c9b69f7c7d05cb193ab602095d24bd9a219004f6fe6f6c9d543b208d41",
+    "LICENSES/MIT.txt": "33567364c2607df3e9f1630e6576d039b219cec0ea7660c77de938325ff505dc",
+    "manual/01-ai-native-development.md": "02d686875bea47fe7472d4521909c046f0b988a512928fa1e983c166562246f0",
+    "manual/02-technology-stack.md": "bf16652c2350b5a3829a263eb9616c7d0372bde227e9497343c55c4e944a2e29",
+    "manual/03-product-requirements.md": "995a4737cd33cb0f92765473971e3f3737bd49948b4bce6a33b064474ada8cff",
+    "manual/04-agent-configuration.md": "c0572bc8c5bf015923024e722c243aa3387e9415f6b738024519b37feda0dfcb",
+    "manual/05-github-governance.md": "1b0213c9302d319a1f348482e2bdebba77d6ab6e36d364a7fcca603eb1370f16",
+    "manual/06-devsecops.md": "843f6c857c91ecb339b29562405d0c46922ac6ad2a29eeb0e8f804fad9328020",
+    "manual/07-database-and-api.md": "be6d5371b7143bc8be2b8edfe9bdab228184ca39d205478077740088ed7c3f47",
+    "manual/08-testing-and-qa.md": "d0cc3c74def5404cc1b146bd1f03c3c3cb3445182d568f5792e2ae6d6f353b13",
+    "manual/09-cicd.md": "5acee1962e6e4f06eedb2f5237993942492cc46d1bc9ca7a2e4261551b29fe38",
+    "manual/10-apple-app-store.md": "7431cce352baf5c328fa2850ce2c6275e33146a94bfadf740ace573c304cf99d",
+    "manual/11-google-play.md": "03fed1c8a45f253aeb9a9994bbf74d1d7e6db799449faf1764b722d5dcd2a68b",
+    "manual/12-production-operations.md": "b1bb77186d2410dcd9cff4dd27dc230c70827a85c294fab6c635016c45fe9e6e",
+    "manual/13-cost-management.md": "288eb4775e20b8bac4c70b3b7e8d20da0e4eaf79a4781a393eeaa50d3eb9c3e2",
+    "manual/14-agent-orchestration.md": "b00a77dd0186685f818d3dc56203ea508eefb34dc7077ed91847dc8c8df51f2b",
+    "manual/15-costint-case-study.md": "b464b40df94653b353700111a7d70710fd574546ffdb639b8d51c04522b32211",
+    "manual/16-production-saas-readiness.md": "02740d014a738aa7739147af98bf659835960e4ab0a41739c930036e363feb21",
+    "release/THIRD_PARTY_NOTICES.md": "65a288c903cd0fa2ccd9047f71a9d31fb92d73780b475fc4f1b20340f80423e5",
+    "release/notices/DejaVu-font-license.txt": "23189699e1c6ec7ba90a24f7c808595412ac49e14d0af880f4ac93a3261cd9b5",
+    "tools/document-build/build.py": "325a2176fcf96362423b799a7955c10ff876b4390808d5115978e555d68fbb89",
+    "tools/document-build/package-lock.json": "3f702efec6ecdab082e44f686cc6d46dcefcd352dd4bf4eb65aebfb41f65a458",
+    "tools/document-build/package.json": "292cc911166bff9b00757503740885b22a970d3ba1447c3a084db947985eb6bf",
+    "tools/document-build/requirements.txt": "fc03dacfdf29a135413d32f3e3a82ed68e5c51ddc9e986b1b47e43fff848c4b3",
+    "tools/document-build/validate.py": "05c1494d9ccf543c12badd55572b8db7ea16d6f08cb800a85c8bf81fcab5d306"
+  },
+  "source_date_epoch": 1796144025,
+  "source_manifest_sha256": "f7981ddacb0e63d0322da9c7dcefa2a49468adbbc1e9de6358c383ba1bb44c21",
+  "source_revision": "3d1f886886d150130c794b7e19fcddd686c10012",
+  "tools": {
+    "Pillow": "13.0.0",
+    "PyMuPDF": "1.26.6",
+    "chromium": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)",
+    "libreoffice": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+    "mermaid": "12.4.1",
+    "pandoc": "pandoc 3.1.11.1",
+    "playwright": "1.62.0",
+    "python": "Python 3.12.14",
+    "python-docx": "1.2.0"
+  }
+}
