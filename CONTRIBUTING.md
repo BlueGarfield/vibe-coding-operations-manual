@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping make engineering practices accessible. The proposed licenses are pending approval; see [Licensing](README.md#licensing).
+Thank you for helping make engineering practices accessible. See [Licensing](LICENSE.md) for the MIT and CC BY 4.0 scopes. Submit only material you have the right to contribute under the applicable terms and identify third-party content and attribution.
 
 1. Search existing issues and open an issue for substantial changes. Never include secrets, private data, or vulnerability details in a public issue.
 2. Make a focused change. Explain the audience, problem, assumptions, and limitations; link primary sources for platform requirements and security claims.

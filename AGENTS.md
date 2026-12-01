@@ -9,4 +9,4 @@ This repository is an operational manual, not a running application. Follow the 
 - Keep operational templates distinct from tested reference implementations.
 - Humans must approve production deployment, release, access and security policy changes, expenditures, and other consequential actions. Do not merge or deploy automatically.
 - Run applicable existing checks, inspect links and changes, and report unverified claims and failures. Do not imply that a checklist or AI review establishes certification.
-- Licensing is proposed, not adopted, until maintainers approve it.
+- Follow the approved licensing scope in [LICENSE.md](LICENSE.md); preserve attribution and third-party notices. Do not publish material with unresolved rights.
